@@ -81,7 +81,7 @@ def main():
     st.set_page_config(page_title="QuerySense", layout="centered")
     st.title("AnalytIQ")
 
-    # -------- HELP SECTION (ALWAYS VISIBLE) --------
+# -------- HELP SECTION (ALWAYS VISIBLE) --------
     with st.sidebar:
         st.title("Help")
         st.subheader("💡 What you can do:")
